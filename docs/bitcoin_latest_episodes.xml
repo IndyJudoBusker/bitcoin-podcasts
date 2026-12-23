@@ -1,5 +1,83 @@
 <?xml version='1.0' encoding='utf-8'?>
-<rss xmlns:atom="http://www.w3.org/2005/Atom" xmlns:itunes="http://www.itunes.com/dtds/podcast-1.0.dtd" xmlns:media="http://search.yahoo.com/mrss/" version="2.0"><channel><title>Bitcoin – Aktuelle Podcast-Folgen</title><link>https://indyjudobusker.github.io/bitcoin-podcasts/bitcoin_latest_episodes.xml</link><description>Die jeweils neueste Folge aller Apple-Podcasts zum Thema Bitcoin</description><lastBuildDate>Wed, 23 Dec 2026 14:08:28 +0000</lastBuildDate><atom:link rel="self" href="https://indyjudobusker.github.io/bitcoin-podcasts/bitcoin_latest_episodes.xml" type="application/rss+xml" /><itunes:image href="https://indyjudobusker.github.io/bitcoin-podcasts/btc-feeda-aggr.png" /><item><title>Letzter Lauf: 23.12.2026, 15:08</title><link>https://indyjudobusker.github.io/bitcoin-podcasts/bitcoin_latest_episodes.xml</link><guid>last-run-2026-12-23T14:08:28.195501+00:00</guid><pubDate>Wed, 23 Dec 2026 14:08:28 +0000</pubDate><itunes:image href="https://indyjudobusker.github.io/bitcoin-podcasts/btc-feeda-aggr.png" /><media:thumbnail url="https://indyjudobusker.github.io/bitcoin-podcasts/btc-feeda-aggr.png" /><media:content url="https://indyjudobusker.github.io/bitcoin-podcasts/btc-feeda-aggr.png" medium="image" type="image/jpeg" /><enclosure url="https://rewerb.com/downloads/test.mp3" length="552233" type="audio/mpeg" /><itunes:duration>00:03:30</itunes:duration><description><![CDATA[Dieser aggregierte Feed wurde zuletzt am 23.12.2026, 15:08 Uhr aktualisiert.]]></description><itunes:summary><![CDATA[Dieser aggregierte Feed wurde zuletzt am 23.12.2026, 15:08 Uhr aktualisiert.]]></itunes:summary></item><item><title>This Week in Bitcoin – Trust Issues</title><link>https://boost.jupiterbroadcasting.com/?show=twib</link><guid>35ac7c67-5815-459e-8e78-7f1bfb55e33b</guid><pubDate>Wed, 23 Dec 2026 14:00:29 +0000</pubDate><itunes:image href="https://feeds.fountain.fm/40huHEEF6JMPGYctMuUI/items/jruq22uLUMkBAH1ZO2TI/files/COVER_ART---DEFAULT---6t8mo2Ash7z2VEKDLolS.jpg" /><media:thumbnail url="https://feeds.fountain.fm/40huHEEF6JMPGYctMuUI/items/jruq22uLUMkBAH1ZO2TI/files/COVER_ART---DEFAULT---6t8mo2Ash7z2VEKDLolS.jpg" /><media:content url="https://feeds.fountain.fm/40huHEEF6JMPGYctMuUI/items/jruq22uLUMkBAH1ZO2TI/files/COVER_ART---DEFAULT---6t8mo2Ash7z2VEKDLolS.jpg" medium="image" type="image/jpeg" /><enclosure url="https://feeds.fountain.fm/40huHEEF6JMPGYctMuUI/items/jruq22uLUMkBAH1ZO2TI/files/AUDIO---DEFAULT---f6N3ryySlG0pi8LBA0jO.mp3" length="30558521" type="audio/mpeg" /><itunes:duration>1262</itunes:duration><description><![CDATA[<p>A Coldcard warning made me rethink what I trusted, the AI boom made me ask where Bitcoin’s buyers went, and the encryption headlines needed a reality check.</p>
+<rss xmlns:atom="http://www.w3.org/2005/Atom" xmlns:itunes="http://www.itunes.com/dtds/podcast-1.0.dtd" xmlns:media="http://search.yahoo.com/mrss/" version="2.0"><channel><title>Bitcoin – Aktuelle Podcast-Folgen</title><link>https://indyjudobusker.github.io/bitcoin-podcasts/bitcoin_latest_episodes.xml</link><description>Die jeweils neueste Folge aller Apple-Podcasts zum Thema Bitcoin</description><lastBuildDate>Wed, 23 Dec 2026 15:08:22 +0000</lastBuildDate><atom:link rel="self" href="https://indyjudobusker.github.io/bitcoin-podcasts/bitcoin_latest_episodes.xml" type="application/rss+xml" /><itunes:image href="https://indyjudobusker.github.io/bitcoin-podcasts/btc-feeda-aggr.png" /><item><title>Letzter Lauf: 23.12.2026, 16:08</title><link>https://indyjudobusker.github.io/bitcoin-podcasts/bitcoin_latest_episodes.xml</link><guid>last-run-2026-12-23T15:08:22.774303+00:00</guid><pubDate>Wed, 23 Dec 2026 15:08:22 +0000</pubDate><itunes:image href="https://indyjudobusker.github.io/bitcoin-podcasts/btc-feeda-aggr.png" /><media:thumbnail url="https://indyjudobusker.github.io/bitcoin-podcasts/btc-feeda-aggr.png" /><media:content url="https://indyjudobusker.github.io/bitcoin-podcasts/btc-feeda-aggr.png" medium="image" type="image/jpeg" /><enclosure url="https://rewerb.com/downloads/test.mp3" length="552233" type="audio/mpeg" /><itunes:duration>00:03:30</itunes:duration><description><![CDATA[Dieser aggregierte Feed wurde zuletzt am 23.12.2026, 16:08 Uhr aktualisiert.]]></description><itunes:summary><![CDATA[Dieser aggregierte Feed wurde zuletzt am 23.12.2026, 16:08 Uhr aktualisiert.]]></itunes:summary></item><item><title>Unchained – Bitcoin Has Competing Plans to Defend Against AI and Quantum Attacks. Which Is Best?</title><link /><guid>91987372-fe8a-11f1-a449-4bfb16a33632</guid><pubDate>Wed, 23 Dec 2026 14:15:00 +0000</pubDate><itunes:image href="https://megaphone-images.spotifycdn.com/podcasts/91987372-fe8a-11f1-a449-4bfb16a33632/image/7c9dab8453d3bf91d07ac16eea32952f.png?max-w=3000&amp;max-h=3000&amp;fit=crop&amp;auto=format,compress" /><media:thumbnail url="https://megaphone-images.spotifycdn.com/podcasts/91987372-fe8a-11f1-a449-4bfb16a33632/image/7c9dab8453d3bf91d07ac16eea32952f.png?max-w=3000&amp;max-h=3000&amp;fit=crop&amp;auto=format,compress" /><media:content url="https://megaphone-images.spotifycdn.com/podcasts/91987372-fe8a-11f1-a449-4bfb16a33632/image/7c9dab8453d3bf91d07ac16eea32952f.png?max-w=3000&amp;max-h=3000&amp;fit=crop&amp;auto=format,compress" medium="image" type="image/jpeg" /><enclosure url="https://pdrl.fm/98e0b1/traffic.megaphone.fm/LSHML6915211715.mp3" length="0" type="audio/mpeg" /><itunes:duration>4590</itunes:duration><description><![CDATA[<p>Bitcoin's developers agree on most of an upgrade against AI and quantum attacks. One question remains: can you keep using today's signatures on their own?</p>
+<p>========================================================</p>
+<p>Thank you to our sponsor!</p>
+<ul>
+  <li><p><strong>Already Have a Crypto-Backed Loan? Get a Better Rate with Arch Lending.</strong></p>
+<p>Arch Lending can beat your current crypto-backed loan interest rate by up to 2%, subject to eligibility. Plus, refinance an eligible third-party loan by December 31 and pay no Arch origination fee. Use code <strong>SwitchToArch</strong> to explore refinancing. <em>Terms and eligibility apply.</em></p>
+<p><a href="https://unchainedcrypto.com/go/arch-podcast-sn"><u>Explore Refinancing</u></a></p>
+</li>
+</ul>
+<p>========================================================</p>
+<p>In two weeks, Bitcoin's developers went from a warning to rival blueprints for replacing the math behind every coin. Most of the plan is settled. The open fight is whether holders can keep signing with secp256k1, Bitcoin's curve since 2009, on its own inside new addresses.</p>
+<p>Cory Klippsten, founder and CEO of Swan, backs Hashstone, which says yes. Samson Mow, CEO of JAN3, would use Waystone, the stricter design from Pieter Wuille, Matt Corallo and other core developers, but has floated Stonecover, a compromise with two address types. Laura Shin puts the Waystone authors' objections to both.</p>
+<p>They cover what the NSA did and didn't say, the "tripwire" that angered users, the cost of hash-based SHRINCS signatures, and why Klippsten fears that separating old coins from new ones could revive the fight over Satoshi's. If neither side budges, Bitcoin faces a question harder than math: who gets to decide.</p>
+<p><br /></p>
+<p><strong>Host:</strong></p>
+<ul>
+  <li><p><a href="https://x.com/laurashin"><u>Laura Shin</u></a> - Founder, CEO and Host of Unchained</p>
+</li>
+</ul>
+<p><strong>Guests:</strong></p>
+<ul>
+  <li><p><a href="https://x.com/coryswan"><u>Cory Klippsten</u></a> - Founder and CEO of Swan</p>
+</li>
+  <li><p><a href="https://x.com/excellion"><u>Samson Mow</u></a> - CEO of JAN3</p>
+</li>
+</ul>
+<p><strong>Timestamps</strong></p>
+<p><em>Timestamps may shift slightly because of ads.</em></p>
+<p>🎬 00:00 Intro</p>
+<p>🧩 03:23 The last fight in Bitcoin's upgrade: can you still use secp256k1 alone?</p>
+<p>🕵️ 06:50 Does it matter whether Bitcoin's curve is broken now or only later?</p>
+<p>📣 12:06 Why Cory says rushing the upgrade sends Bitcoin's opponents a signal</p>
+<p>🛡️ 20:32 Samson makes the core developers' case: Bitcoin is a security protocol</p>
+<p>🪨 28:53 Stonecover: why Samson wants two address types instead of one</p>
+<p>💳 37:21 Arch Lending: Beat your current crypto-backed loan rate by up to 2% with code SwitchToArch at https://unchainedcrypto.com/go/arch-podcast-sn</p>
+<p>🚨 38:14 The 'tripwire' that angered Bitcoiners, and why Samson still likes it</p>
+<p>🪙 47:02 Why Cory fears separate address types put Satoshi's coins in play</p>
+<p>🔐 54:24 SHRINCS: what quantum-resistant signatures would cost Bitcoin users</p>
+<p>🔀 01:04:59 What happens if neither side budges, and could the chain split?</p>
+<p>🎯 01:09:23 What would change Cory's and Samson's minds about the upgrade?</p><p> </p><p>Learn more about your ad choices. Visit <a href="https://megaphone.fm/adchoices">megaphone.fm/adchoices</a></p>]]></description><itunes:summary><![CDATA[<p>Bitcoin's developers agree on most of an upgrade against AI and quantum attacks. One question remains: can you keep using today's signatures on their own?</p>
+<p>========================================================</p>
+<p>Thank you to our sponsor!</p>
+<ul>
+  <li><p><strong>Already Have a Crypto-Backed Loan? Get a Better Rate with Arch Lending.</strong></p>
+<p>Arch Lending can beat your current crypto-backed loan interest rate by up to 2%, subject to eligibility. Plus, refinance an eligible third-party loan by December 31 and pay no Arch origination fee. Use code <strong>SwitchToArch</strong> to explore refinancing. <em>Terms and eligibility apply.</em></p>
+<p><a href="https://unchainedcrypto.com/go/arch-podcast-sn"><u>Explore Refinancing</u></a></p>
+</li>
+</ul>
+<p>========================================================</p>
+<p>In two weeks, Bitcoin's developers went from a warning to rival blueprints for replacing the math behind every coin. Most of the plan is settled. The open fight is whether holders can keep signing with secp256k1, Bitcoin's curve since 2009, on its own inside new addresses.</p>
+<p>Cory Klippsten, founder and CEO of Swan, backs Hashstone, which says yes. Samson Mow, CEO of JAN3, would use Waystone, the stricter design from Pieter Wuille, Matt Corallo and other core developers, but has floated Stonecover, a compromise with two address types. Laura Shin puts the Waystone authors' objections to both.</p>
+<p>They cover what the NSA did and didn't say, the "tripwire" that angered users, the cost of hash-based SHRINCS signatures, and why Klippsten fears that separating old coins from new ones could revive the fight over Satoshi's. If neither side budges, Bitcoin faces a question harder than math: who gets to decide.</p>
+<p><br /></p>
+<p><strong>Host:</strong></p>
+<ul>
+  <li><p><a href="https://x.com/laurashin"><u>Laura Shin</u></a> - Founder, CEO and Host of Unchained</p>
+</li>
+</ul>
+<p><strong>Guests:</strong></p>
+<ul>
+  <li><p><a href="https://x.com/coryswan"><u>Cory Klippsten</u></a> - Founder and CEO of Swan</p>
+</li>
+  <li><p><a href="https://x.com/excellion"><u>Samson Mow</u></a> - CEO of JAN3</p>
+</li>
+</ul>
+<p><strong>Timestamps</strong></p>
+<p><em>Timestamps may shift slightly because of ads.</em></p>
+<p>🎬 00:00 Intro</p>
+<p>🧩 03:23 The last fight in Bitcoin's upgrade: can you still use secp256k1 alone?</p>
+<p>🕵️ 06:50 Does it matter whether Bitcoin's curve is broken now or only later?</p>
+<p>📣 12:06 Why Cory says rushing the upgrade sends Bitcoin's opponents a signal</p>
+<p>🛡️ 20:32 Samson makes the core developers' case: Bitcoin is a security protocol</p>
+<p>🪨 28:53 Stonecover: why Samson wants two address types instead of one</p>
+<p>💳 37:21 Arch Lending: Beat your current crypto-backed loan rate by up to 2% with code SwitchToArch at https://unchainedcrypto.com/go/arch-podcast-sn</p>
+<p>🚨 38:14 The 'tripwire' that angered Bitcoiners, and why Samson still likes it</p>
+<p>🪙 47:02 Why Cory fears separate address types put Satoshi's coins in play</p>
+<p>🔐 54:24 SHRINCS: what quantum-resistant signatures would cost Bitcoin users</p>
+<p>🔀 01:04:59 What happens if neither side budges, and could the chain split?</p>
+<p>🎯 01:09:23 What would change Cory's and Samson's minds about the upgrade?</p><p> </p><p>Learn more about your ad choices. Visit <a href="https://megaphone.fm/adchoices">megaphone.fm/adchoices</a></p>]]></itunes:summary></item><item><title>This Week in Bitcoin – Trust Issues</title><link>https://boost.jupiterbroadcasting.com/?show=twib</link><guid>35ac7c67-5815-459e-8e78-7f1bfb55e33b</guid><pubDate>Wed, 23 Dec 2026 14:00:29 +0000</pubDate><itunes:image href="https://feeds.fountain.fm/40huHEEF6JMPGYctMuUI/items/jruq22uLUMkBAH1ZO2TI/files/COVER_ART---DEFAULT---6t8mo2Ash7z2VEKDLolS.jpg" /><media:thumbnail url="https://feeds.fountain.fm/40huHEEF6JMPGYctMuUI/items/jruq22uLUMkBAH1ZO2TI/files/COVER_ART---DEFAULT---6t8mo2Ash7z2VEKDLolS.jpg" /><media:content url="https://feeds.fountain.fm/40huHEEF6JMPGYctMuUI/items/jruq22uLUMkBAH1ZO2TI/files/COVER_ART---DEFAULT---6t8mo2Ash7z2VEKDLolS.jpg" medium="image" type="image/jpeg" /><enclosure url="https://feeds.fountain.fm/40huHEEF6JMPGYctMuUI/items/jruq22uLUMkBAH1ZO2TI/files/AUDIO---DEFAULT---f6N3ryySlG0pi8LBA0jO.mp3" length="30558521" type="audio/mpeg" /><itunes:duration>1262</itunes:duration><description><![CDATA[<p>A Coldcard warning made me rethink what I trusted, the AI boom made me ask where Bitcoin’s buyers went, and the encryption headlines needed a reality check.</p>
 <p><strong>Episode Links</strong></p>
 <ul>
 <li>🎉 <a href="https://boost.jupiterbroadcasting.com/?show=twib">Boost from the Web</a></li>
@@ -125,8 +203,8 @@
 <p>Guy's Takes on YouTube (Link: <a href="https://www.youtube.com/@GuysTake">https://www.youtube.com/@GuysTake</a>)   </p>
 <p>Guy Swann on YouTube (Link: <a href="https://www.youtube.com/@theguyswann">https://www.youtube.com/@theguyswann</a>)   </p>
 <p>⁠Bitcoin Audible on X⁠ (Link: <a href="https://x.com/BitcoinAudible">https://x.com/BitcoinAudible</a>)   </p>
-<p>The Guy Swann Network Broadcast Room on Keet (Link: keet://chat/gfoimqragkz9s8tr4uhccmkthxxbiuz99r3nr4z67tpdo6iiu4op4xx7daqwx5on9c6swp8af4b9m4oqbww18yhd8oi5uwikhu6ipn3uq1g98upwsjtcniwrxxxkoojo7x9heseb849uw7tf5jp79dp696xfgyedtd3okfnmae9fg3g9j8bf7dx7btrhrya)</p>]]></itunes:summary></item><item><title>Bitcoin Audible – Read_953 - A Superposition of Rumors</title><link>https://fountain.fm/episode/V5wSmUB19h6r4XpUMuua</link><guid>9292c340-f64f-4761-b7d6-638e24a9c27d</guid><pubDate>Wed, 23 Dec 2026 11:00:29 +0000</pubDate><itunes:image href="https://feeds.fountain.fm/jju8hH7aXnP0afzXN7GS/items/ORGJZhGEYcV2oUqVDbE7/files/COVER_ART---DEFAULT---0fH1rTcU9FAhD9o1Ty9Q.jpg" /><media:thumbnail url="https://feeds.fountain.fm/jju8hH7aXnP0afzXN7GS/items/ORGJZhGEYcV2oUqVDbE7/files/COVER_ART---DEFAULT---0fH1rTcU9FAhD9o1Ty9Q.jpg" /><media:content url="https://feeds.fountain.fm/jju8hH7aXnP0afzXN7GS/items/ORGJZhGEYcV2oUqVDbE7/files/COVER_ART---DEFAULT---0fH1rTcU9FAhD9o1Ty9Q.jpg" medium="image" type="image/jpeg" /><enclosure url="https://prefix.up.audio/s/feeds.fountain.fm/jju8hH7aXnP0afzXN7GS/items/ORGJZhGEYcV2oUqVDbE7/files/VIDEO---DEFAULT---qL6CVZOrCX7F4E8cGYHd.mp4/ORIGINAL.mp3" length="55800466" type="audio/mpeg" /><itunes:duration>3487</itunes:duration><description><![CDATA[<p>****"Right now, all we have is speculation, which is to say announcements of announcements. There is nothing of substance. There is no public demonstration of a novel key recovery mechanism for secp256r1, let alone a practical one."*   </p>
-<p>_*~ Gigi*_***   </p>
+<p>The Guy Swann Network Broadcast Room on Keet (Link: keet://chat/gfoimqragkz9s8tr4uhccmkthxxbiuz99r3nr4z67tpdo6iiu4op4xx7daqwx5on9c6swp8af4b9m4oqbww18yhd8oi5uwikhu6ipn3uq1g98upwsjtcniwrxxxkoojo7x9heseb849uw7tf5jp79dp696xfgyedtd3okfnmae9fg3g9j8bf7dx7btrhrya)</p>]]></itunes:summary></item><item><title>Bitcoin Audible – Read_953 - A Superposition of Rumors</title><link>https://fountain.fm/episode/V5wSmUB19h6r4XpUMuua</link><guid>9292c340-f64f-4761-b7d6-638e24a9c27d</guid><pubDate>Wed, 23 Dec 2026 11:00:29 +0000</pubDate><itunes:image href="https://feeds.fountain.fm/jju8hH7aXnP0afzXN7GS/items/ORGJZhGEYcV2oUqVDbE7/files/COVER_ART---DEFAULT---0fH1rTcU9FAhD9o1Ty9Q.jpg" /><media:thumbnail url="https://feeds.fountain.fm/jju8hH7aXnP0afzXN7GS/items/ORGJZhGEYcV2oUqVDbE7/files/COVER_ART---DEFAULT---0fH1rTcU9FAhD9o1Ty9Q.jpg" /><media:content url="https://feeds.fountain.fm/jju8hH7aXnP0afzXN7GS/items/ORGJZhGEYcV2oUqVDbE7/files/COVER_ART---DEFAULT---0fH1rTcU9FAhD9o1Ty9Q.jpg" medium="image" type="image/jpeg" /><enclosure url="https://prefix.up.audio/s/feeds.fountain.fm/jju8hH7aXnP0afzXN7GS/items/ORGJZhGEYcV2oUqVDbE7/files/VIDEO---DEFAULT---qL6CVZOrCX7F4E8cGYHd.mp4/ORIGINAL.mp3" length="55800466" type="audio/mpeg" /><itunes:duration>3487</itunes:duration><description><![CDATA[<p>***"Right now, all we have is speculation, which is to say announcements of announcements. There is nothing of substance. There is no public demonstration of a novel key recovery mechanism for secp256r1, let alone a practical one."   </p>
+<p>~ Gigi***   </p>
 <p>In this episode I read Gigi’s “A Superposition of Rumors”, digging into the latest hysteria around supposed quantum and lattice breakthroughs that are claimed to threaten elliptic curve cryptography. I walk through how Bitcoin actually uses keys and hashes, why most UTXOs and even Satoshi’s coins are not practically at risk, and why rushing NSA‑endorsed “post‑quantum” signature schemes into Bitcoin is more dangerous than the rumors themselves. Along the way I explore AI‑assisted cryptanalysis, the economics of real-world attacks, and why we need sobriety, not panic, when it comes to upgrading Bitcoin’s security assumptions.   </p>
 <p>Check out the original article: <em>A Superposition of Rumors</em> by Gigi (Link: <a href="https://dergigi.com/2026/12/10/a-superposition-of-rumors/">https://dergigi.com/2026/12/10/a-superposition-of-rumors/</a></p>
 <p><strong>Chapters</strong>   </p>
@@ -152,8 +230,8 @@
 <p>Guy's Takes on YouTube (Link: <a href="https://www.youtube.com/@GuysTake">https://www.youtube.com/@GuysTake</a>)   </p>
 <p>Guy Swann on YouTube (Link: <a href="https://www.youtube.com/@theguyswann">https://www.youtube.com/@theguyswann</a>)   </p>
 <p>⁠Bitcoin Audible on X⁠ (Link: <a href="https://x.com/BitcoinAudible">https://x.com/BitcoinAudible</a>)   </p>
-<p>The Guy Swann Network Broadcast Room on Keet (Link: keet://chat/gfoimqragkz9s8tr4uhccmkthxxbiuz99r3nr4z67tpdo6iiu4op4xx7daqwx5on9c6swp8af4b9m4oqbww18yhd8oi5uwikhu6ipn3uq1g98upwsjtcniwrxxxkoojo7x9heseb849uw7tf5jp79dp696xfgyedtd3okfnmae9fg3g9j8bf7dx7btrhrya)</p>]]></description><itunes:summary><![CDATA[<p>****"Right now, all we have is speculation, which is to say announcements of announcements. There is nothing of substance. There is no public demonstration of a novel key recovery mechanism for secp256r1, let alone a practical one."*   </p>
-<p>_*~ Gigi*_***   </p>
+<p>The Guy Swann Network Broadcast Room on Keet (Link: keet://chat/gfoimqragkz9s8tr4uhccmkthxxbiuz99r3nr4z67tpdo6iiu4op4xx7daqwx5on9c6swp8af4b9m4oqbww18yhd8oi5uwikhu6ipn3uq1g98upwsjtcniwrxxxkoojo7x9heseb849uw7tf5jp79dp696xfgyedtd3okfnmae9fg3g9j8bf7dx7btrhrya)</p>]]></description><itunes:summary><![CDATA[<p>***"Right now, all we have is speculation, which is to say announcements of announcements. There is nothing of substance. There is no public demonstration of a novel key recovery mechanism for secp256r1, let alone a practical one."   </p>
+<p>~ Gigi***   </p>
 <p>In this episode I read Gigi’s “A Superposition of Rumors”, digging into the latest hysteria around supposed quantum and lattice breakthroughs that are claimed to threaten elliptic curve cryptography. I walk through how Bitcoin actually uses keys and hashes, why most UTXOs and even Satoshi’s coins are not practically at risk, and why rushing NSA‑endorsed “post‑quantum” signature schemes into Bitcoin is more dangerous than the rumors themselves. Along the way I explore AI‑assisted cryptanalysis, the economics of real-world attacks, and why we need sobriety, not panic, when it comes to upgrading Bitcoin’s security assumptions.   </p>
 <p>Check out the original article: <em>A Superposition of Rumors</em> by Gigi (Link: <a href="https://dergigi.com/2026/12/10/a-superposition-of-rumors/">https://dergigi.com/2026/12/10/a-superposition-of-rumors/</a></p>
 <p><strong>Chapters</strong>   </p>
@@ -615,91 +693,7 @@ This episode is for information and education only and is not financial advice. 
 <p><a href="https://tftc.io/martys-bent/">https://tftc.io/martys-bent/</a></p>
 <p>Podcast</p>
 <p><a href="https://www.tftc.io/tag/podcasts/">https://www.tftc.io/tag/podcasts/</a></p>
-<p>Disclosure: Bitcoin services are provided by Block, Inc. Bitcoin services are not licensable activity in all U.S. states and territories, and not all services are available in all states. Bitkey is not available in New York. Block, Inc. operates in New York as Block of Delaware and is licensed to engage in virtual currency business activity by the New York State Department of Financial Services. Bitcoin is a non-deposit, non-bank product that is not FDIC insured and involves risk, including monetary loss. For additional information, see the Bitcoin disclosures: <a href="https://help.cash.app/btcdisclosures">https://help.cash.app/btcdisclosures</a></p>]]></itunes:summary></item><item><title>Unchained – The Chopping Block: TRACE Act, Labs' Cryptography Embargo, and Why AI Is Speedrunning the Crypto Policy Wars</title><link /><guid>f7466656-fb7f-11f1-a33a-f3e850d88aec</guid><pubDate>Sat, 19 Dec 2026 14:00:00 +0000</pubDate><itunes:image href="https://megaphone-images.spotifycdn.com/podcasts/f7466656-fb7f-11f1-a33a-f3e850d88aec/image/2f1b7fe7d42d1ec34f633d46ec2e3f18.jpg?max-w=3000&amp;max-h=3000&amp;fit=crop&amp;auto=format,compress" /><media:thumbnail url="https://megaphone-images.spotifycdn.com/podcasts/f7466656-fb7f-11f1-a33a-f3e850d88aec/image/2f1b7fe7d42d1ec34f633d46ec2e3f18.jpg?max-w=3000&amp;max-h=3000&amp;fit=crop&amp;auto=format,compress" /><media:content url="https://megaphone-images.spotifycdn.com/podcasts/f7466656-fb7f-11f1-a33a-f3e850d88aec/image/2f1b7fe7d42d1ec34f633d46ec2e3f18.jpg?max-w=3000&amp;max-h=3000&amp;fit=crop&amp;auto=format,compress" medium="image" type="image/jpeg" /><enclosure url="https://pdrl.fm/98e0b1/traffic.megaphone.fm/LSHML1364167264.mp3" length="0" type="audio/mpeg" /><itunes:duration>3663</itunes:duration><description><![CDATA[<p>Welcome to The Chopping Block, where crypto insiders Haseeb Qureshi, Tom Schmidt and Robert Leshner chop it up about the latest in crypto. This week they're joined by Peter Van Valkenburgh, executive director of Coin Center, as Washington runs the crypto playbook on AI.</p>
-<p>Haseeb lays out the bills in play: the TRACE Act, which would make anyone downloading an open weight model hand over a name, a verified phone number and a government ID; the CLAIM Act's strict liability for the labs; and the SAFE AI Act for frontier labs. Peter says AI policy is speedrunning what took crypto 14 years, that the frontier labs may be stoking the moral panic because they want to get regulated, and that Microsoft's case for KYC leans on FATF, whose own research says under 1% of illicit funds are ever blocked. Robert asks whether KYC even works when IDs, faces and voices can be faked in real time, Haseeb argues the real cost is the precedent, and Tom points to last week's passport breach. Then the cryptography embargo: Anthropic blocking cryptography research, reports of NSA pressure on the labs, and a protest letter from some 300 academic cryptographers. Peter makes the First Amendment case against jawboning, Haseeb breaks from his usual civil libertarian bias to call frontier cryptography research gain of function research, Robert asks who should get to do it, and Tom wonders whether an emergency restriction can stay temporary.</p>
-<p>Listen to the episode on <a href="https://bit.ly/3w9HQ7J"><u>Apple Podcasts</u></a>, <a href="https://bit.ly/3wiIOyy"><u>Spotify</u></a>, <a href="https://pods.media/the-chopping-block"><u>Pods</u></a>, <a href="https://fountain.fm/"><u>Fountain</u></a>, <a href="https://podcastaddict.com/"><u>Podcast Addict</u></a>, <a href="https://pocketcasts.com/"><u>Pocket Casts</u></a>, <a href="https://music.amazon.com/"><u>Amazon Music</u></a>, or on your favorite podcast platform.</p>
-<p><br /></p>
-<p><strong>Show highlights</strong></p>
-<p>🔹 The TRACE Act is KYC for open models: a name, country, affiliation, verified phone number and email, plus a government ID to download open weights. Fines go up to $50,000 for platforms.</p>
-<p>🔹 Also in the mix: the CLAIM Act's strict liability for the labs, and the SAFE AI Act for frontier labs.</p>
-<p>🔹 Peter: “to me it feels like we're just speed running what we did in crypto.” Crypto policy got 14 years of slow ramp-up; AI got about three.</p>
-<p>🔹 Peter suspects the frontier labs are stoking the moral panic because they want to be regulated like nuclear power.</p>
-<p>🔹 Microsoft's Brad Smith lauds FATF. Peter: FATF's own research says under 1% of illicit funds are ever blocked by KYC.</p>
-<p>🔹 The bill KYCs the download, not the inference, and GitHub is cited as a platform that would have to comply.</p>
-<p>🔹 Robert on fake IDs, faces and voices: “I feel like it's bypassed in 12 seconds.”</p>
-<p>🔹 Haseeb: nobody runs Kimi K3 locally on a whim. The real cost is the precedent, and honeypots of KYC data.</p>
-<p>🔹 Artex, the open source hacking harness that GitHub took down, and what abliterated open models can already do.</p>
-<p>🔹 Haseeb: “who could object to taking your shoes off at an airport?” Robert: the US rolled it back.</p>
-<p>🔹 Anthropic blocks cryptography research, and some 300 academic cryptographers sign a protest letter.</p>
-<p>🔹 Peter on jawboning: the Murthy plaintiffs lost, while NRA v. Vullo won because there was a smoking gun.</p>
-<p>🔹 Haseeb breaks from his libertarian bias: “cryptography is the ultimate public good,” and “The labs right now are treating math like hunting trophies.”</p>
-<p>🔹 Peter: “I trust the 280 academic cryptographers more than I trust Donald Trump and the NSA.”</p>
-<p>🔹 Tom asks whether an emergency restriction can stay temporary. Peter: emergency powers never come back.</p>
-<p>🔹 Peter on Project Control, Coin Center's push to defend control over your money, your intelligence and your speech.</p>
-<p><br /></p>
-<p>Hosts</p>
-<p>⭐️<a href="https://twitter.com/hosseeb"><u>Haseeb Qureshi</u></a>, Managing Partner at Dragonfly</p>
-<p>⭐️<a href="https://twitter.com/tomhschmidt"><u>Tom Schmidt</u></a>, General Partner at Dragonfly</p>
-<p>⭐️<a href="https://twitter.com/rleshner"><u>Robert Leshner</u></a>, Founder &amp; CEO of Superstate</p>
-<p><br /></p>
-<p>Guest</p>
-<p>⭐️<a href="https://twitter.com/valkenburgh"><u>Peter Van Valkenburgh</u></a>, Executive Director at Coin Center</p>
-<p><br /></p>
-<p><br /><a href="http://choppingblock.xyz"><strong>Disclosures</strong></a></p>
-<p><br /></p>
-<p>Timestamps</p>
-<p>00:00 Intro</p>
-<p>01:01 KYC for Open Models</p>
-<p>03:25 Speedrunning Crypto Policy</p>
-<p>11:34 Microsoft Lauds FATF</p>
-<p>15:59 Can KYC Even Work?</p>
-<p>25:51 Taking Off Your Shoes</p>
-<p>27:39 The Cryptography Embargo</p>
-<p>33:19 Jawboning the Labs</p>
-<p>43:03 Gain of Function Math</p>
-<p>51:10 Who Chooses the Few?</p><p> </p><p>Learn more about your ad choices. Visit <a href="https://megaphone.fm/adchoices">megaphone.fm/adchoices</a></p>]]></description><itunes:summary><![CDATA[<p>Welcome to The Chopping Block, where crypto insiders Haseeb Qureshi, Tom Schmidt and Robert Leshner chop it up about the latest in crypto. This week they're joined by Peter Van Valkenburgh, executive director of Coin Center, as Washington runs the crypto playbook on AI.</p>
-<p>Haseeb lays out the bills in play: the TRACE Act, which would make anyone downloading an open weight model hand over a name, a verified phone number and a government ID; the CLAIM Act's strict liability for the labs; and the SAFE AI Act for frontier labs. Peter says AI policy is speedrunning what took crypto 14 years, that the frontier labs may be stoking the moral panic because they want to get regulated, and that Microsoft's case for KYC leans on FATF, whose own research says under 1% of illicit funds are ever blocked. Robert asks whether KYC even works when IDs, faces and voices can be faked in real time, Haseeb argues the real cost is the precedent, and Tom points to last week's passport breach. Then the cryptography embargo: Anthropic blocking cryptography research, reports of NSA pressure on the labs, and a protest letter from some 300 academic cryptographers. Peter makes the First Amendment case against jawboning, Haseeb breaks from his usual civil libertarian bias to call frontier cryptography research gain of function research, Robert asks who should get to do it, and Tom wonders whether an emergency restriction can stay temporary.</p>
-<p>Listen to the episode on <a href="https://bit.ly/3w9HQ7J"><u>Apple Podcasts</u></a>, <a href="https://bit.ly/3wiIOyy"><u>Spotify</u></a>, <a href="https://pods.media/the-chopping-block"><u>Pods</u></a>, <a href="https://fountain.fm/"><u>Fountain</u></a>, <a href="https://podcastaddict.com/"><u>Podcast Addict</u></a>, <a href="https://pocketcasts.com/"><u>Pocket Casts</u></a>, <a href="https://music.amazon.com/"><u>Amazon Music</u></a>, or on your favorite podcast platform.</p>
-<p><br /></p>
-<p><strong>Show highlights</strong></p>
-<p>🔹 The TRACE Act is KYC for open models: a name, country, affiliation, verified phone number and email, plus a government ID to download open weights. Fines go up to $50,000 for platforms.</p>
-<p>🔹 Also in the mix: the CLAIM Act's strict liability for the labs, and the SAFE AI Act for frontier labs.</p>
-<p>🔹 Peter: “to me it feels like we're just speed running what we did in crypto.” Crypto policy got 14 years of slow ramp-up; AI got about three.</p>
-<p>🔹 Peter suspects the frontier labs are stoking the moral panic because they want to be regulated like nuclear power.</p>
-<p>🔹 Microsoft's Brad Smith lauds FATF. Peter: FATF's own research says under 1% of illicit funds are ever blocked by KYC.</p>
-<p>🔹 The bill KYCs the download, not the inference, and GitHub is cited as a platform that would have to comply.</p>
-<p>🔹 Robert on fake IDs, faces and voices: “I feel like it's bypassed in 12 seconds.”</p>
-<p>🔹 Haseeb: nobody runs Kimi K3 locally on a whim. The real cost is the precedent, and honeypots of KYC data.</p>
-<p>🔹 Artex, the open source hacking harness that GitHub took down, and what abliterated open models can already do.</p>
-<p>🔹 Haseeb: “who could object to taking your shoes off at an airport?” Robert: the US rolled it back.</p>
-<p>🔹 Anthropic blocks cryptography research, and some 300 academic cryptographers sign a protest letter.</p>
-<p>🔹 Peter on jawboning: the Murthy plaintiffs lost, while NRA v. Vullo won because there was a smoking gun.</p>
-<p>🔹 Haseeb breaks from his libertarian bias: “cryptography is the ultimate public good,” and “The labs right now are treating math like hunting trophies.”</p>
-<p>🔹 Peter: “I trust the 280 academic cryptographers more than I trust Donald Trump and the NSA.”</p>
-<p>🔹 Tom asks whether an emergency restriction can stay temporary. Peter: emergency powers never come back.</p>
-<p>🔹 Peter on Project Control, Coin Center's push to defend control over your money, your intelligence and your speech.</p>
-<p><br /></p>
-<p>Hosts</p>
-<p>⭐️<a href="https://twitter.com/hosseeb"><u>Haseeb Qureshi</u></a>, Managing Partner at Dragonfly</p>
-<p>⭐️<a href="https://twitter.com/tomhschmidt"><u>Tom Schmidt</u></a>, General Partner at Dragonfly</p>
-<p>⭐️<a href="https://twitter.com/rleshner"><u>Robert Leshner</u></a>, Founder &amp; CEO of Superstate</p>
-<p><br /></p>
-<p>Guest</p>
-<p>⭐️<a href="https://twitter.com/valkenburgh"><u>Peter Van Valkenburgh</u></a>, Executive Director at Coin Center</p>
-<p><br /></p>
-<p><br /><a href="http://choppingblock.xyz"><strong>Disclosures</strong></a></p>
-<p><br /></p>
-<p>Timestamps</p>
-<p>00:00 Intro</p>
-<p>01:01 KYC for Open Models</p>
-<p>03:25 Speedrunning Crypto Policy</p>
-<p>11:34 Microsoft Lauds FATF</p>
-<p>15:59 Can KYC Even Work?</p>
-<p>25:51 Taking Off Your Shoes</p>
-<p>27:39 The Cryptography Embargo</p>
-<p>33:19 Jawboning the Labs</p>
-<p>43:03 Gain of Function Math</p>
-<p>51:10 Who Chooses the Few?</p><p> </p><p>Learn more about your ad choices. Visit <a href="https://megaphone.fm/adchoices">megaphone.fm/adchoices</a></p>]]></itunes:summary></item><item><title>Bitcoin Takeover Podcast – S17 E59: Launching Shielded CSV with Robin Linus, Liam Eagen &amp; Ying Tong Lai</title><link>https://bitcoin-takeover.com/audio/?name=2026-12-19_s17_e59_robin_linus_liam_eagen_ying_tong_lang_shielded_csv.mp3</link><guid>https://bitcoin-takeover.com/audio/?name=2026-12-19_s17_e59_robin_linus_liam_eagen_ying_tong_lang_shielded_csv.mp3</guid><pubDate>Sat, 19 Dec 2026 12:40:00 +0000</pubDate><itunes:image href="https://bitcoin-takeover.com/audio/images/2026-12-19_s17-e59-robin-linus-liam-eagen-ying-tong-lang-shielded-csv-cover-square.jpg" /><media:thumbnail url="https://bitcoin-takeover.com/audio/images/2026-12-19_s17-e59-robin-linus-liam-eagen-ying-tong-lang-shielded-csv-cover-square.jpg" /><media:content url="https://bitcoin-takeover.com/audio/images/2026-12-19_s17-e59-robin-linus-liam-eagen-ying-tong-lang-shielded-csv-cover-square.jpg" medium="image" type="image/jpeg" /><enclosure url="https://bitcoin-takeover.com/audio/media/2026-12-19_s17_e59_robin_linus_liam_eagen_ying_tong_lang_shielded_csv.mp3" length="180156018" type="audio/mpeg" /><itunes:duration>03:07:03</itunes:duration><description><![CDATA[<p>Robin Linus, Liam Eagen and Ying Tong Lang from the {ideal} team joined me live on December 17, 2026 to launch Shielded CSV on Bitcoin mainnet right in the middle of the podcast. Ten months after announcing their team on S17 E4, they came back after a sleepless night waiting on slow Bitcoin blocks to tweet out wallet.shieldedcsv.com, open source the code and walk me through how client-side validation with zero-knowledge shields brings Zcash-level privacy and scalable, post-quantum-friendly payments to Bitcoin without waiting for a soft fork.</p>
+<p>Disclosure: Bitcoin services are provided by Block, Inc. Bitcoin services are not licensable activity in all U.S. states and territories, and not all services are available in all states. Bitkey is not available in New York. Block, Inc. operates in New York as Block of Delaware and is licensed to engage in virtual currency business activity by the New York State Department of Financial Services. Bitcoin is a non-deposit, non-bank product that is not FDIC insured and involves risk, including monetary loss. For additional information, see the Bitcoin disclosures: <a href="https://help.cash.app/btcdisclosures">https://help.cash.app/btcdisclosures</a></p>]]></itunes:summary></item><item><title>Bitcoin Takeover Podcast – S17 E59: Launching Shielded CSV with Robin Linus, Liam Eagen &amp; Ying Tong Lai</title><link>https://bitcoin-takeover.com/audio/?name=2026-12-19_s17_e59_robin_linus_liam_eagen_ying_tong_lang_shielded_csv.mp3</link><guid>https://bitcoin-takeover.com/audio/?name=2026-12-19_s17_e59_robin_linus_liam_eagen_ying_tong_lang_shielded_csv.mp3</guid><pubDate>Sat, 19 Dec 2026 12:40:00 +0000</pubDate><itunes:image href="https://bitcoin-takeover.com/audio/images/2026-12-19_s17-e59-robin-linus-liam-eagen-ying-tong-lang-shielded-csv-cover-square.jpg" /><media:thumbnail url="https://bitcoin-takeover.com/audio/images/2026-12-19_s17-e59-robin-linus-liam-eagen-ying-tong-lang-shielded-csv-cover-square.jpg" /><media:content url="https://bitcoin-takeover.com/audio/images/2026-12-19_s17-e59-robin-linus-liam-eagen-ying-tong-lang-shielded-csv-cover-square.jpg" medium="image" type="image/jpeg" /><enclosure url="https://bitcoin-takeover.com/audio/media/2026-12-19_s17_e59_robin_linus_liam_eagen_ying_tong_lang_shielded_csv.mp3" length="180156018" type="audio/mpeg" /><itunes:duration>03:07:03</itunes:duration><description><![CDATA[<p>Robin Linus, Liam Eagen and Ying Tong Lang from the {ideal} team joined me live on December 17, 2026 to launch Shielded CSV on Bitcoin mainnet right in the middle of the podcast. Ten months after announcing their team on S17 E4, they came back after a sleepless night waiting on slow Bitcoin blocks to tweet out wallet.shieldedcsv.com, open source the code and walk me through how client-side validation with zero-knowledge shields brings Zcash-level privacy and scalable, post-quantum-friendly payments to Bitcoin without waiting for a soft fork.</p>
 <p>We dig into the technical trade-offs behind Shielded CSV: why Bitcoin L1 only needs to provide data availability and ordering, why bridging real bitcoin in and out is still the hardest piece of the puzzle, and how Liam's SHA-3 hash-based Morphs proof system runs recursive proofs in 20 megabytes of memory on a phone with no trusted setup and no elliptic curves. Along the way we talk through OP_CAT, Great Script Restoration, Simplicity, premature ossification, CurveSmash and the post-quantum threat, formal verification in Lean, AI de-anonymization risks and why private digital cash matters politically.</p>
 <p>During the livestream I also set up my own retro Shielded CSV wallet, claimed faucet sats, sent out-of-band gift links, ran our guess-the-number giveaway with live modular math drama and let Ying Tong play the Bitcoin Takeover fantasy game.</p>
 <p>Watch the full livestream on YouTube: <a href="https://www.youtube.com/live/AzNFq4Pjtok">https://www.youtube.com/live/AzNFq4Pjtok</a></p>
